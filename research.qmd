@@ -14,6 +14,8 @@ My research lies at the intersection of comparative politics and international s
 
 ### When Does Women's Representation Matter? Rethinking Civil Society and Gender Provisions in Peace Agreements
 
+[[Best Poster Award]{.award} [FSU Department of Political Science, Spring 2026]{.award-meta}]{.award-line}
+
 <details>
 <summary>Abstract</summary>
 This project examines the conditions under which women's participation in peace negotiations translates into substantive gender provisions in peace agreements. Building on research emphasizing the importance of women's formal authority in negotiations, I investigate whether broader women's civil society participation strengthens the relationship between women's representation at the negotiating table and gender-responsive peace agreement design. The project combines agreement-level data on women's participation and gender provisions with cross-national measures of women's civil society participation.
@@ -24,6 +26,8 @@ This project examines the conditions under which women's participation in peace 
 [Working Paper]{.tag}
 
 ### From Atrocity to Agreement: Examining Wartime Sexual Violence in Peace Agreement Design
+
+[[Presented at]{.venues-label} [ISA 2027]{.venue} [SPSA 2027]{.venue} [Carolinas Conflict Consortium 2026]{.venue}]{.venues}
 
 <details>
 <summary>Abstract</summary>
@@ -37,6 +41,8 @@ This project investigates whether wartime sexual violence is associated with the
 ### Government Actions, Social Hostility, and Anti-Religion Hate Crime: An Examination of Emboldenment in Anti-Religion Hate Crime Offending
 
 [with Matthew Vanden Bosch]{.coauthors}
+
+[[Presented at]{.venues-label} [SPSA 2027]{.venue}]{.venues}
 
 <details>
 <summary>Abstract</summary>
