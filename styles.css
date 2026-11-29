@@ -277,54 +277,22 @@ details[open] {
 
 details[open] summary { margin-bottom: 0.4rem; }
 
-/* ---------- Presentation venues & awards (research page) ---------- */
-.venues {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem;
-  margin: 0.35rem 0 0.2rem;
-}
-
-.venues-label {
-  color: var(--muted);
-  font-size: 0.85rem;
-  margin-right: 0.15rem;
-}
-
-.venue {
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: var(--ink);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 0.05rem 0.6rem;
-  background: #fff;
-}
-
+/* ---------- Awards (research page) ---------- */
 .award-line {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
-  margin: 0.35rem 0 0.2rem;
+  display: block;
+  margin: 0.3rem 0 0.15rem;
+  font-size: 0.88rem;
+  color: var(--muted);
 }
 
 .award {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: #fff;
-  background: var(--garnet);
-  border-radius: 999px;
-  padding: 0.08rem 0.65rem;
+  color: var(--garnet);
+  font-weight: 500;
 }
 
-.award::before { content: "\2605\00a0"; }  /* star before the award name */
+.award::before { content: "\2605\00a0"; }  /* small star before the award name */
 
-.award-meta {
-  color: var(--muted);
-  font-size: 0.85rem;
-}
+.award-meta::before { content: "\00b7\00a0"; }  /* middle dot separator */
 
 /* ---------- Two-column rows (presentations, teaching) ---------- */
 .rows p {

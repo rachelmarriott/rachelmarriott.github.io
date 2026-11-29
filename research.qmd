@@ -27,8 +27,6 @@ This project examines the conditions under which women's participation in peace 
 
 ### From Atrocity to Agreement: Examining Wartime Sexual Violence in Peace Agreement Design
 
-[[Presented at]{.venues-label} [ISA 2027]{.venue} [SPSA 2027]{.venue} [Carolinas Conflict Consortium 2026]{.venue}]{.venues}
-
 <details>
 <summary>Abstract</summary>
 This project investigates whether wartime sexual violence is associated with the inclusion of gender provisions in comprehensive peace agreements. I theorize that widespread conflict-related sexual violence can increase the political and normative salience of gendered harms, creating domestic and international legitimacy pressures for negotiators to address these issues during peace processes. The project uses cross-national data on conflict-related sexual violence, peace agreements, conflict intensity, and political institutions.
@@ -41,8 +39,6 @@ This project investigates whether wartime sexual violence is associated with the
 ### Government Actions, Social Hostility, and Anti-Religion Hate Crime: An Examination of Emboldenment in Anti-Religion Hate Crime Offending
 
 [with Matthew Vanden Bosch]{.coauthors}
-
-[[Presented at]{.venues-label} [SPSA 2027]{.venue}]{.venues}
 
 <details>
 <summary>Abstract</summary>
