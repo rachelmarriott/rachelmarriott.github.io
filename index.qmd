@@ -51,7 +51,9 @@ Before FSU, I earned a B.S. in Political Science and French, *summa cum laude*, 
 ::: {.mini-list}
 [When Does Women's Representation Matter? Rethinking Civil Society and Gender Provisions in Peace Agreements](research.qmd#representation)
 
-[From Atrocity to Agreement: Examining Wartime Sexual Violence in Peace Agreement Design](research.qmd#atrocity)
+[From Atrocity to Agreement: Conflict-Related Sexual Violence and Gender Provisions in Peace Agreements](research.qmd#atrocity)
+
+[Same Rules, More Women? Inclusion and Allocation in Diplomatic Delegation, 1998–2024](research.qmd#samerules)
 
 [Government Actions, Social Hostility, and Anti-Religion Hate Crime: An Examination of Emboldenment in Anti-Religion Hate Crime Offending](research.qmd#hatecrime) <span class="mini-meta">with Matthew Vanden Bosch</span>
 :::

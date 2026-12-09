@@ -18,18 +18,29 @@ My research lies at the intersection of comparative politics and international s
 
 <details>
 <summary>Abstract</summary>
-This project examines the conditions under which women's participation in peace negotiations translates into substantive gender provisions in peace agreements. Building on research emphasizing the importance of women's formal authority in negotiations, I investigate whether broader women's civil society participation strengthens the relationship between women's representation at the negotiating table and gender-responsive peace agreement design. The project combines agreement-level data on women's participation and gender provisions with cross-national measures of women's civil society participation.
+Women who hold formal roles in peace negotiations are more likely to secure gender provisions, yet similarly positioned women achieve very different outcomes across peace processes. I argue that women's civil society conditions the influence of women at the table. Women's organizations set agendas, raise the costs of excluding women's demands, and connect delegates to organized constituencies, but they need allies inside formal negotiations to turn those resources into agreement text. Formal representation and women's civil society should therefore act as complements. Using data on women's participation in 92 comprehensive peace agreements signed between 1990 and 2021, I find that the interaction between women delegates and women's civil society participation is positive and of similar size across specifications, although it is estimated imprecisely in this small sample. The association between women delegates and gender provisions is distinguishable from zero only where women's civil society participation is above the sample average. Where women are absent from the table, I find no association between women's civil society and gender provisions. The results identify a scope condition for the finding that formal power matters, and they suggest that support for women's seats at the table is likely to be most effective when paired with support for women's organizations outside it.
 </details>
 :::
 
 ::: {.paper #atrocity}
 [Working Paper]{.tag}
 
-### From Atrocity to Agreement: Examining Wartime Sexual Violence in Peace Agreement Design
+### From Atrocity to Agreement: Conflict-Related Sexual Violence and Gender Provisions in Peace Agreements
 
 <details>
 <summary>Abstract</summary>
-This project investigates whether wartime sexual violence is associated with the inclusion of gender provisions in comprehensive peace agreements. I theorize that widespread conflict-related sexual violence can increase the political and normative salience of gendered harms, creating domestic and international legitimacy pressures for negotiators to address these issues during peace processes. The project uses cross-national data on conflict-related sexual violence, peace agreements, conflict intensity, and political institutions.
+Conflict-related sexual violence (CRSV) is the most pervasive human rights violation and yet a recurring feature of contemporary armed conflict. While existing scholarship has made substantial progress in explaining why armed actors perpetrate sexual violence, we know far less about whether these abuses are associated with the institutional design of post-conflict settlements. This paper examines whether conflicts characterized by more severe wartime sexual violence are more likely to produce comprehensive peace agreements containing gender provisions. I argue that severe CRSV may increase the political salience of gendered harms and raise the legitimacy costs of excluding gender-responsive commitments from negotiated settlements. Under these conditions, gender provisions can function as mechanisms of institutional acknowledgment, allowing negotiators to signal responsiveness to international norms, advocacy pressure, and demands for accountability. Using data from the Sexual Violence in Armed Conflict (SVAC) dataset and the PA-X Peace Agreements Database, I estimate the relationship between CRSV severity and the inclusion of gender provisions in comprehensive peace agreements. The findings indicate that conflicts characterized by more severe sexual violence are significantly more likely to produce agreements containing gender provisions, even after accounting for conflict intensity, regime characteristics, state capacity, international involvement, and regional variation. By linking wartime atrocities to post-conflict institutional design, this paper demonstrates how gendered violence can leave enduring institutional traces in peace settlements.
+</details>
+:::
+
+::: {.paper #samerules}
+[Working Paper]{.tag}
+
+### Same Rules, More Women? Inclusion and Allocation in Diplomatic Delegation, 1998–2024
+
+<details>
+<summary>Abstract</summary>
+Research on foreign policy elites often asks who enters the diplomatic corps but pays less attention to where governments send them. I argue that ambassadorial appointments have two components: inclusion, or how readily a government appoints women overall, and allocation, or how that readiness varies across diplomatic relationships. Governments earn reputational rewards mainly for inclusion, while the credibility risks of each relationship shape allocation. As a result, they can appoint more women without changing which posts women receive. Using Gender and Diplomacy (GenDip) data on 196 sending states from 1998 to 2024, I show that women's share of heads of mission rose from 5.9 to 23.5 percent, yet the relative association between a receiving state's gender equality and the appointment of women there remained stable. Newly appointed women were not confined to marginal posts, but allocation did not converge across destinations. These findings suggest that gains in representation can coexist with enduring inequalities in who represents a state where. For research on foreign policy elites, they also identify allocation as a source of selection.
 </details>
 :::
 
@@ -87,16 +98,18 @@ This project examines how elite cues shape public opinion across different domai
 </details>
 :::
 
-## Conference Presentations
+## Conference Participation
 
 ::: {.rows}
-[International Studies Association Annual Convention, Atlanta, GA *(accepted)*]{.row-main}[2027]{.row-date}
+[Carolinas Conflict Consortium (CCC)]{.row-main}[2026]{.row-date}
 
-[Southern Political Science Association Annual Meeting, St. Petersburg, FL *(accepted)*]{.row-main}[2027]{.row-date}
+[Florida Political Science Association (FPSA)]{.row-main}[2026, 2027 *(scheduled)*]{.row-date}
 
-[Carolinas Conflict Consortium, Atlanta, GA]{.row-main}[2026]{.row-date}
+[International Studies Association (ISA)]{.row-main}[2027 *(scheduled)*]{.row-date}
 
-[Southern Political Science Association Annual Meeting, Virtual]{.row-main}[2026]{.row-date}
-
-[Florida Political Science Association Annual Meeting, Saint Leo, FL]{.row-main}[2026]{.row-date}
+[Southern Political Science Association (SPSA)]{.row-main}[2026, 2027 *(scheduled)*]{.row-date}
 :::
+
+**Panel Chair:** ISA 2027 *(scheduled)*
+
+**Discussant:** CCC 2026; SPSA 2027 *(scheduled)*
